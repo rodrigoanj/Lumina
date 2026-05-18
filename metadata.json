@@ -1,0 +1,8 @@
+{
+  "name": "Lumina Odontologia",
+  "description": "Clínica odontológica estética premium em São Paulo. Especialistas em transformações de sorriso, facetas de porcelana e clareamento dental.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
